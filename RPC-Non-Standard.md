@@ -1,169 +1,166 @@
-## Non Standard RPC calls
-
-### Blockchain
 ### getchaintxstats
 
 #### Supported
 
-abc: yes
+* abc
 
 #### Unupported
 
-bu: no
-xt: no
-bitprim: no
+* bu
+* xt
+* bitprim
 
 ### getdifficulty
 
 #### Supported
 
-abc: yes
-bu: yes
-xt: yes
+* abc
+* bu
+* xt
 
 #### Unupported
 
-bitprim: no
+* bitprim
 
 ### getmempoolancestors
 
 #### Supported
 
-abc: yes
+* abc
 
 #### Unupported
 
-bu: no
-xt: no
-bitprim: no
+* bu
+* xt
+* bitprim
 
 ### getmempooldescendants
 
 #### Supported
-abc: yes
+* abc
 
 #### Unupported
 
-bu: no
-xt: no
-bitprim: no
+* bu
+* xt
+* bitprim
 
 ### getmempoolentry
 
 #### Supported
 
-abc: yes
+* abc
 
 #### Unupported
 
-bu: no
-xt: no
-bitprim: no
+* bu
+* xt
+* bitprim
 
 ### getmempoolinfo
 
 #### Supported
 
-abc: yes
-bu: yes
-xt: yes
+* abc
+* bu
+* xt
 
 #### Unupported
 
-bitprim: no
+* bitprim
 
 ### getrawmempool
 
 #### Supported
 
-abc: yes
-bu: yes
-xt: yes
+* abc
+* bu
+* xt
 
 #### Unupported
 
-bitprim: no
+* bitprim
 
 ### gettxout
 
 #### Supported
 
-abc: yes
-bu: yes
-xt: yes
+* abc
+* bu
+* xt
 
 #### Unupported
 
-bitprim: no
+* bitprim
 
 ### gettxoutproof
 
 #### Supported
 
-abc: yes
-bu: yes
-xt: yes
+* abc
+* bu
+* xt
 
 #### Unupported
 
-bitprim: no
+* bitprim
 
 ### gettxoutsetinfo
 
 #### Supported
 
-abc: yes
-bu: yes
-xt: yes
+* abc
+* bu
+* xt
 
 #### Unupported
 
-bitprim: no
+* bitprim
 
 ### preciousblock
 
 #### Supported
 
-abc: yes
+* abc
 
 #### Unupported
 
-bu: no
-xt: no
-bitprim: no
+* bu
+* xt
+* bitprim
 
 ### pruneblockchain
 
 #### Supported
 
-abc: yes
+* abc
 
 #### Unupported
 
-bu: no
-xt: no
-bitprim: no
+* bu
+* xt
+* bitprim
 
 ### verifychain
 
 #### Supported
 
-abc: yes
-bu: yes
-xt: yes
+* abc
+* bu
+* xt
 
 #### Unupported
 
-bitprim: no
+* bitprim
 
 ### verifytxoutproof
 
 #### Supported
 
-bu: yes
-xt: yes
+* bu
+* xt
 
 #### Unupported
 
-abc: no
-bitprim: no
+* abc
+* bitprim
